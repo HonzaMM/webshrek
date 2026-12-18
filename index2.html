@@ -1,28 +1,34 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="cs">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>O mě</title>
-    <link rel="stylesheet" href="index2.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>O mně | Jan Mareček</title>
+  <link rel="stylesheet" href="index.css">
 </head>
 <body>
-    <div class = "kontejner">
-        <header class = "hlavicka">
-            <img src= "../Stranka/pic.jpg" alt="Profilový obrázek" class = "profilovka">
-            <h1>Jan Mareček</h1>
-            
-        </header>
-        
-        <main>
-            <section class = "karta">
-                <h2>Kdo jsem?</h2>
-                <p class="description">Jmenuji se Jan Mareček a jsem studentem 2. ročníku oboru Informační technologie na VASS Boskovice. Zajímám se o programování, modelování a IT technologie obecně. Rád se učím nové věci a rozvíjím své dovednosti v oblasti IT.</p>
-            </section>
-        </main>
-        <footer class = "paticka">
-            <p class="copyright">&copy; 2026 Jan Mareček. Vytvořeno v hodině TWA</p>
-        </footer>
-    </div>
+  <header>
+    <a class="logo" href="./" aria-label="Jan Mareček – úvod">JM<span>.</span></a>
+    <nav aria-label="Hlavní navigace">
+      <a href="index2.html" aria-current="page">O mně</a>
+      <a href="index1.html">Dovednosti</a>
+      <a href="index3.html">Koníčky</a>
+      <a href="index4.html">Kontakty<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19L19 5M6 5h13v13"/></svg></a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero detail">
+      <div>
+        <a class="back" href="./">← Zpět na úvod</a>
+        <h1>O mně<span>.</span></h1>
+        <div class="info"><p>Jmenuji se Jan Mareček a jsem studentem 2. ročníku oboru Informační technologie na VASS Boskovice. Zajímám se o programování, modelování a IT technologie obecně. Rád se učím nové věci a rozvíjím své dovednosti v oblasti IT.</p></div>
+      </div>
+      <div class="photo">
+        <figure><img src="/pic.jpg" alt="Jan Mareček na horách" width="150" height="150"></figure>
+      </div>
+    </section>
+    
+  </main>
+  <footer><span>© 2026 Jan Mareček</span> Vytvořeno v hodině TWA</footer>
 </body>
 </html>
