@@ -101,3 +101,36 @@ footer {
         font-size: 16px;
     }
 }
+
+/* Úvodní stránka */
+.uvod nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    border-radius: 0;
+}
+
+.uvod main {
+    margin-top: 0;
+    border-radius: 0 0 18px 18px;
+    text-align: center;
+}
+
+.uvod h2 {
+    border: none;
+    padding: 0;
+    margin-bottom: 12px;
+}
+
+.uvod p {
+    max-width: 560px;
+    margin: 8px auto;
+    text-wrap: balance;
+}
+
+@media (max-width: 400px) {
+    .uvod nav a {
+        font-size: 13px;
+        padding: 9px 4px;
+    }
+}
